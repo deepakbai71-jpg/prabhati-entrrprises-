@@ -1,0 +1,6 @@
+{
+  "name": "Prabhati Enterprises",
+  "description": "B2B Dealer Ordering App for Paints, Paint Tools, Hardware, Door Fittings, and wholesale hardware distribution.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
